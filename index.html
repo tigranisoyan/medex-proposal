@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Կայքի առաջարկ՝ Medex կլինիկա և լաբորատորիա</title>
+<meta name="description" content="Կայքի առաջարկ կլինիկայի համար՝ հետազոտությունների գներով։ Պաշտոնական կայք չէ։">
+<meta property="og:title" content="Կայքի առաջարկ՝ Medex կլինիկա և լաբորատորիա">
+<meta property="og:description" content="Պաշտոնական կայք չէ։">
+<meta property="og:image" content="photos/lobby.jpg">
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2712%27%20fill%3D%27%2314806a%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20font-size%3D%2736%27%20font-weight%3D%27700%27%20font-family%3D%27Arial%27%20text-anchor%3D%27middle%27%20fill%3D%27%23fff%27%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wdth,wght@75..100,300..800&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; }
+html { scroll-padding-top: 1rem; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; } button, input, select { font: inherit; color: inherit; } button, summary { cursor: pointer; }
+h1, h2, h3 { text-wrap: balance; } ul, ol { list-style: none; padding: 0; }
+.acts { display: flex; flex-wrap: wrap; gap: .75rem; }
+.draft { font-size: .875rem; line-height: 1.45; padding: .6rem 0; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+:root { --teal: #0f7a66; --mint: #2fc39f; --ink: #10231f; --pale: #e4f5f0; --grey: #4c5f5a; --rule: #cfe0db; }
+body { font: 400 1.0625rem/1.6 "Noto Sans Armenian", sans-serif; color: var(--ink); background: #fff; }
+body:has(.sum:not([hidden])) { padding-bottom: 5.5rem; }
+:focus-visible { outline: 3px solid #f08a24; outline-offset: 2px; }
+.wrap { width: min(76rem, 100% - 2.5rem); margin-inline: auto; }
+.draft { background: var(--ink); color: #fff; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: .7rem 0; }
+.top img { width: 3.2rem; height: 3.2rem; } .top nav { display: flex; gap: 1.75rem; } .top a { text-decoration: none; padding: .5rem 0; } .top nav a:hover { color: var(--teal); } .top a[href^=tel] { font-weight: 700; }
+.hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 1rem; }
+.hero__say { background: var(--teal); color: #fff; border-radius: 1.5rem; padding: clamp(1.75rem, 4.5vw, 4rem); display: flex; flex-direction: column; justify-content: flex-end; min-height: 33rem; }
+.hero__say :focus-visible { outline-color: #fff; }
+h1 { font-weight: 800; font-size: clamp(3.8rem, 9.5vw, 8rem); line-height: .9; letter-spacing: -.05em; }
+.hero p { font-size: 1.25rem; max-width: 30ch; margin: 1.25rem 0 1.75rem; }
+.btn { display: inline-flex; align-items: center; min-height: 3.1rem; padding: .5rem 1.5rem; border-radius: .8rem; background: var(--teal); color: #fff; text-decoration: none; font-weight: 700; border: 0; }
+.btn:hover { background: var(--ink); color: #fff; } .hero .btn { background: #fff; color: var(--teal); } .hero .btn:hover { background: var(--ink); color: #fff; } .btn--line, .hero .btn--line { background: none; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.hero__pics { display: grid; grid-template-rows: 1fr 1fr; gap: 1rem; min-height: 0; } .hero__pics img { border-radius: 1.5rem; min-height: 0; } .hero__pics div { min-height: 0; overflow: hidden; border-radius: 1.5rem; position: relative; } .hero__pics div img { position: absolute; inset: 0; }
+.does { padding: clamp(2.5rem, 5vw, 4rem) 0; } .does ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem 2rem; } .does li { border-top: 3px solid var(--mint); padding-top: .9rem; font-weight: 600; font-size: 1.1rem; line-height: 1.4; }
+.tests { background: var(--pale); padding: clamp(3rem, 7vw, 6rem) 0; }
+h2 { font-weight: 800; font-size: clamp(2rem, 4.4vw, 3.4rem); line-height: 1.08; letter-spacing: -.025em; }
+.tests__head { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 3rem; align-items: end; margin-bottom: 1.5rem; } .tests__head p { color: var(--grey); max-width: 46ch; }
+.search { width: 100%; min-height: 3.75rem; padding: .5rem 1.25rem; font-size: 1.2rem; border: 2px solid var(--teal); border-radius: .9rem; background: #fff; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 1.5rem; } .chips button { min-height: 2.75rem; padding: .3rem 1rem; border-radius: .7rem; border: 0; background: #fff; } .chips button:hover { background: var(--rule); } .chips button[aria-pressed=true] { background: var(--teal); color: #fff; }
+#list { background: #fff; border-radius: 1.25rem; padding: .5rem clamp(1rem, 2.5vw, 2rem); display: grid; grid-template-columns: 1fr 1fr; column-gap: 3rem; }
+#list button { display: grid; grid-template-columns: 1.6rem 1fr auto; gap: .9rem; align-items: center; width: 100%; text-align: left; padding: .75rem 0; min-height: 3.5rem; background: none; border: 0; border-bottom: 1px solid var(--rule); }
+#list i { width: 1.6rem; height: 1.6rem; border-radius: .4rem; border: 2px solid var(--teal); display: grid; place-items: center; color: #fff; font: 700 1.1rem/1 sans-serif; } #list button:hover i { background: var(--pale); }
+#list [aria-pressed=true] i { background: var(--teal); } #list [aria-pressed=true] i::after { content: "✓"; }
+#list small { color: var(--grey); margin-left: .35rem; } #list b { white-space: nowrap; }
+#none { padding: 1.5rem 0; }
+.sum { position: fixed; inset: auto 0 0; z-index: 5; background: var(--ink); color: #fff; } .sum[hidden] { display: none; } .sum .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .8rem 0; } .sum b { font-size: 1.35rem; white-space: nowrap; } .sum .btn { background: var(--mint); color: var(--ink); } .sum .btn:hover { background: #fff; }
+.sum .clear { background: none; border: 0; text-decoration: underline; text-underline-offset: .2em; padding: .5rem; }
+.two { padding: clamp(3.5rem, 8vw, 7rem) 0; } .two h2 { margin-bottom: 2rem; }
+.two__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; } .two img { height: auto; aspect-ratio: 16/10; border-radius: 1.25rem; }
+.two h3 { font-size: 1.6rem; line-height: 1.25; font-weight: 700; margin: 1.1rem 0 .5rem; } .two p { color: var(--grey); margin-bottom: 1rem; }
+@media (max-width: 52rem) {
+  .top nav { display: none; } .hero .wrap, .tests__head, #list, .two__grid { grid-template-columns: 1fr; }
+  .hero__say { min-height: 0; padding-top: 3rem; } .hero__pics { grid-template-rows: none; grid-template-columns: 1fr 1fr; height: 13rem; } .does ul { grid-template-columns: minmax(0, 1fr); gap: .9rem; } .does li { border-top-width: 2px; padding-top: .6rem; }
+  .sum .clear { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="draft"><div class="wrap"><strong>Սա կայքի առաջարկ է, ոչ թե կլինիկայի պաշտոնական կայքը։</strong> Լուսանկարներն ու գները Yandex Maps-ից են։</div></div>
+<header class="top"><div class="wrap"><a href="#main"><img src="photos/logo.jpg" alt="Medex, էջի սկիզբ"></a><nav aria-label="Բաժիններ"><a href="#tests">Գներ</a><a href="#places">Մասնաճյուղեր</a></nav><a href="tel:+37410203301">010 20 33 01</a></div></header>
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero__say">
+        <h1>Medex</h1>
+        <p>Կլինիկա և լաբորատորիա Երևանում՝ երկու մասնաճյուղով։</p>
+        <div class="acts"><a class="btn" href="#tests">Գտնել հետազոտություն</a><a class="btn btn--line" href="#places">Մասնաճյուղեր</a></div>
+      </div>
+      <div class="hero__pics"><div><img src="photos/lab.jpg" alt="Լաբորատորիան՝ մանրադիտակով և վերլուծիչ սարքերով"></div><div><img src="photos/lobby.jpg" alt="Սպասասրահը՝ փիրուզագույն պատով" style="object-position: 50% 62%"></div></div>
+    </div>
+  </section>
+
+  <section class="does"><div class="wrap"><h2 class="sr">Ինչ ենք անում</h2><ul><li>Լաբորատոր հետազոտություններ</li><li>Գործիքային հետազոտություններ</li><li>Էսթետիկ ծառայություններ</li><li>Մասնագետների խորհրդատվություն</li></ul></div></section>
+
+  <section class="tests" id="tests">
+    <div class="wrap">
+      <div class="tests__head"><h2>Հետազոտություններ և գներ</h2><p>Նշեք այն, ինչ գրել է բժիշկը, և կտեսնեք ընդհանուր գումարը։</p></div>
+      <label class="sr" for="q">Որոնել հետազոտություն</label>
+      <input class="search" id="q" type="search" placeholder="Օրինակ՝ գլյուկոզա կամ TSH" autocomplete="off">
+      <div class="chips" id="chips"></div>
+      <div id="list"></div>
+    </div>
+  </section>
+
+  <section class="wrap two" id="places">
+    <h2>Երկու հասցե</h2>
+    <div class="two__grid">
+      <article><img src="photos/khorenatsi.jpg" alt="Խորենացու մասնաճյուղի մուտքը՝ Medex ցուցանակով" loading="lazy"><h3>Խորենացի 5</h3><p>Երեքշաբթի – հինգշաբթի՝ 09:00–18:00։ Մյուս օրերը կճշտենք։</p><div class="acts"><a class="btn" href="tel:+37444203301">044 20 33 01</a><a class="btn btn--line" href="https://yandex.com/maps/org/medeks/62099114535/">Քարտեզ</a></div></article>
+      <article><img src="photos/azatutyan.jpg" alt="Ազատության մասնաճյուղի մուտքը՝ աստիճաններով" loading="lazy" style="object-position: 50% 35%"><h3>Ազատության 4</h3><p>Երեքշաբթի – հինգշաբթի՝ 09:00–18:00։ Մյուս օրերը կճշտենք։</p><div class="acts"><a class="btn" href="tel:+37410203301">010 20 33 01</a><a class="btn btn--line" href="https://yandex.com/maps/org/medeks/220943845110/">Քարտեզ</a></div></article>
+    </div>
+  </section>
+</main>
+<div class="sum" id="sum" hidden><div class="wrap"><span><span id="cnt"></span> <b id="tot"></b></span><span><button class="clear" id="clear">Մաքրել</button> <a class="btn" href="tel:+37410203301">Զանգահարել</a></span></div></div>
+<script>
+const G = {
+  'Արյուն': [['Արյան ընդհանուր հետազոտություն','CBC',2000],['Արյան ընդհանուր հետազոտություն, լեյկոֆորմուլա','CBC+DIF',3000],['Էրիթրոցիտների նստեցման արագություն','ESR',1000],['Ընդհանուր կոագուլոգրամմա','Total Coag',5000],['Ֆիբրինոգեն','FG',2000],['Պրոթրոմբինային ժամանակ','PT, INR',1500],['D-դիմեր','D-Dimer',8000]],
+  'Կենսաքիմիա': [['Գլյուկոզա','GLUC',1000],['Գլիկոլիզացված հեմոգլոբին','HbA1C',5000],['Ընդհանուր խոլեստերին','Chol total',1000],['Ցածր խտության խոլեստերին','LDL',2000],['Բարձր խտության խոլեստերին','HDL',1000],['Տրիգլիցերիդներ','Trigl',1000],['ԱԼՏ','ALT',1000],['ԱՍՏ','AST',1000],['Բիլիռուբին ընդհանուր','Bil-T',1500],['Կրեատինին','CREA',1000],['Միզանյութ','UREA',1000],['Միզաթթու','UA',1000],['Ընդհանուր սպիտակուց','TP',1000],['Երկաթ','Fe',1500],['Ֆերրիտին','Ferritin',5000],['Մագնեզիում','Mg',1500],['Կալցիում ընդհանուր','Ca',1000]],
+  'Հորմոններ': [['Թիրեոտրոպ հորմոն','TSH',4500],['Թիրօքսին ազատ','T4 free',5000],['Տրիյոդթիրոնին ազատ','T3 free',4500],['Թիրեոպերօքսիդազայի հակամարմիններ','Tp-Ab',5000],['Պրոլակտին','PRL',5000],['Ֆոլիկուլախթանիչ հորմոն','FSH',5000],['Լյուտեինացնող հորմոն','LH',5000],['Տեստոստերոն','TEST',5000],['Խորիոնիկ գոնադոտրոպին','HCG',6000],['Ինսուլին','Insulin',6000]],
+  'Վիտամիններ': [['Վիտամին D','25(OH)D',10000],['Վիտամին B12','B12',7000],['Ֆոլաթթու','B9',8000]],
+  'Ինֆեկցիաներ': [['Հեպատիտ B','HBsAg',6000],['Հեպատիտ C','HCV Ab',6000],['ՄԻԱՎ','HIV 1/2',6000],['Սիֆիլիս','Syphilis Ab',3000],['Տոքսոպլազմա IgG','TOXO',6000],['Բրուցելյոզ','Brucella',4000]],
+  'Ալերգիա': [['Իմունոգլոբուլին E ընդհանուր','IgE',6500],['Սննդային ալերգեններ, 20 ցուցանիշ','Food',35000],['Շնչառական ալերգեններ, 20 ցուցանիշ','Inhalation',35000]],
+  'Մեզ': [['Մեզի ընդհանուր հետազոտություն','U-Total',2000],['Մեզի ընդհանուր հետազոտություն նստվածքով','U-Total + sediment',3000]],
+  'ՈՒՁՀ': [['Որովայնի խոռոչի օրգանների ՈՒՁՀ','3D/4D',10000],['Վահանաձև գեղձի ՈՒՁՀ','3D/4D',10000],['Կրծքագեղձի ՈՒՁՀ','3D/4D',15000],['Միզային համակարգի ՈՒՁՀ','',10000],['Փոքր կոնքի ՈՒՁՀ','',10000],['Հոդերի ՈՒՁՀ','զույգ հոդեր',15000],['Գլխի և պարանոցի անոթների դուպլեքս','',15000],['Ստորին վերջույթների անոթների դուպլեքս','երկու ոտք',15000]],
+  'Թերապևտ': [['Թերապևտի խորհրդատվություն և բուժում','',10000],['Կրկնակի խորհրդատվություն','1 ամսվա ընթացքում',5000]]
+};
+const all = Object.entries(G).flatMap(([g, a]) => a.map(([n, c, p]) => ({ g, n, c, p }))), on = new Set();
+const $ = id => document.getElementById(id), money = n => String(n).replace(/\B(?=(\d{3})+$)/g, ' ') + ' ֏';
+let group = 'Արյուն';
+$('chips').innerHTML = [...Object.keys(G), 'Բոլորը'].map(g => `<button type="button" aria-pressed="${g === group}">${g}</button>`).join('');
+const norm = s => s.toLowerCase().replace(/եւ/g, 'և').replace(/[\s-]/g, '');
+function draw() {
+  const q = norm($('q').value);
+  const hit = all.map((t, i) => [t, i]).filter(([t]) => q ? norm(t.n + t.c).includes(q) : group === 'Բոլորը' || t.g === group);
+  $('list').innerHTML = hit.map(([t, i]) => `<button type="button" data-i="${i}" aria-pressed="${on.has(i)}"><i></i><span>${t.n}${t.c ? ` <small>${t.c}</small>` : ''}</span><b>${money(t.p)}</b></button>`).join('') || '<p id="none">Այդ անունով չգտանք։ Զանգահարեք 010 20 33 01, կօգնենք։</p>';
+}
+function sum() { const a = [...on]; $('sum').hidden = !a.length; $('cnt').textContent = a.length + ' հետազոտություն՝'; $('tot').textContent = money(a.reduce((s, i) => s + all[i].p, 0)); }
+$('chips').onclick = e => { if (e.target.tagName !== 'BUTTON') return; group = e.target.textContent; $('q').value = ''; $('chips').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === e.target)); draw(); };
+$('q').oninput = () => { const q = $('q').value.trim(); $('chips').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', !q && b.textContent === group)); draw(); };
+$('list').onclick = e => { const b = e.target.closest('button'); if (!b) return; const i = +b.dataset.i; on.has(i) ? on.delete(i) : on.add(i); b.setAttribute('aria-pressed', on.has(i)); sum(); };
+$('clear').onclick = () => { on.clear(); draw(); sum(); };
+draw();
+</script>
+</body>
+</html>
